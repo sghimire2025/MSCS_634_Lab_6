@@ -1,0 +1,18 @@
+[project]
+name = "lab6"
+version = "0.1.0"
+description = "Association Rule Mining with Apriori and FP-Growth"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "mlxtend",
+    "fpgrowth-py",
+    "openpyxl",
+    "requests",
+    "jupyter",
+    "ipykernel",
+]
