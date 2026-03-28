@@ -1,9 +1,9 @@
 # MSCS 634 Lab 6: Association Rule Mining with Apriori and FP-Growth
 
-**Name:** Suresh Ghimire
-**Course:** MSCS 634 – Advanced Big Data and Data Mining
-**Professor:** Satish Penmatsa
-**Lab 6:** Association Rule Mining with Apriori and FP-Growth
+**Name:** Suresh Ghimire  
+**Course:** MSCS 634 – Advanced Big Data and Data Mining  
+**Professor:** Satish Penmatsa  
+**Lab 6:** Association Rule Mining with Apriori and FP-Growth  
 
 ## Purpose of the Lab
 This lab explores association rule mining techniques using the Apriori and FP-Growth algorithms on the Online Retail Dataset from the UCI Machine Learning Repository. The goal was to identify frequent itemsets, generate meaningful association rules, compare the efficiency of both algorithms, and visualize the patterns using Seaborn.
@@ -37,8 +37,8 @@ Both algorithms produced identical frequent itemsets and association rules. The 
 ### Algorithm Comparison
 | Algorithm | Frequent Itemsets | Association Rules | Runtime (s) |
 |---|---:|---:|---:|
-| Apriori | — | — | ~47.0000 |
-| FP-Growth | — | — | <1.0000 |
+| Apriori | 231 | 71 | 46.8172 |
+| FP-Growth | 231 | 71 | 7.6194 |
 
 
 ## Strengths and Weaknesses Observed
